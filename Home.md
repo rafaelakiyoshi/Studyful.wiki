@@ -16,8 +16,8 @@ Here are the features of Studyful
 ### Crowd-Centered
 We let the students, or anyone else, create new questions and expand the community. The questions feed a network of knowledge and creates a Database that any student can View, Answer, Validate and Classify the question as easy or Hard.
 
-### Student Guide
-
+### A Guide for the Student
+As the students answers the questions in the plataform, we provide them the feedback to indicate what is the next subject they should study!
 
 
 ### Tracking
