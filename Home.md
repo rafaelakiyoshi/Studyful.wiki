@@ -1,5 +1,10 @@
 Welcome to the _Studyful _wiki!
 
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/0IGHCPA.png">
+</p>
+
+
 _Studyful _is a collaborative platform to help Brazilian students in their studies to National Exam the High School (ENEM). This project will be build following the [Mayhew usability engineering lifecycle](https://dl.acm.org/citation.cfm?id=299574). 
 
 # Why _Studyful_?
@@ -28,3 +33,54 @@ As the students answers the questions in the plataform, we provide them the feed
 _Studyful_ track the students performance to help him visualize where their need to study now. We calculate where the student is good enough in a subject and suggest to move on to the next.
 
 ### And More!
+
+## Project Tasks Schedule
+
+### Requirements Analysys 
+
+Task | Responsible | Deadline
+------------- | ------------- | -------------
+User Profile | Gustavo Sabino | 12/03/2018
+Tasks Analysis | Rafael Akiyoshi | 17/03/2018
+Platform Features | Gustavo Sabino | 19/03/2018
+Project's General Principles | Rafael Akiyoshi | 22/03/2018
+Usabilitys Goals | Gustavo Sabino | 24/03/2018
+Style Guide | Rafael Akiyoshi | 28/03/2018
+
+
+### Design, Evaluation and Development
+
+#### Level 1
+
+Task | Responsible | Deadline
+------------- | ------------- | -------------
+Reengineering of Work  | Gustavo Sabino | 06/04/2018
+Conceptual Model Project  | Rafael Akiyoshi | 12/04/2018
+Prototypes of Conceptual Model | Gustavo Sabino | 17/04/2018
+Interactive evaluation of Conceptual Model | Rafael Akiyoshi | 21/04/2018
+Style Guide | Gustavo Sabino | 25/04/2018
+
+#### Level 2
+
+Task | Responsible | Deadline
+------------- | ------------- | -------------
+Screen design patterns  | Gustavo Sabino | 30/05/2018
+Screen design patterns prototype  | Rafael Akiyoshi | 05/05/2018
+Interactive evaluation of Screen Prototypes | Gustavo Sabino | 11/05/2018
+Style Guide | Rafael Akiyoshi | 16/05/2018
+
+#### Level 3
+
+Task | Responsible | Deadline
+------------- | ------------- | -------------
+Design Detailed of User Interface  | Rafael Akiyoshi | 21/05/2018
+Interactive evaluation of Detailed Interface Design | Gustavo Sabino | 25/05/2018
+Style Guide | Rafael Akiyoshi | 30/05/2018
+
+
+### Installation
+Task | Responsible | Deadline
+------------- | ------------- | -------------
+Installation  | Both          | 09/06/2018
+Users Review  | Both          | 18/06/2018
+Updates      | Both           | 27/06/2018
