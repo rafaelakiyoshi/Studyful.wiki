@@ -26,3 +26,5 @@ As the students answers the questions in the plataform, we provide them the feed
 
 ### Tracking
 _Studyful_ track the students performance to help him visualize where their need to study now. We calculate where the student is good enough in a subject and suggest to move on to the next.
+
+### And More!
