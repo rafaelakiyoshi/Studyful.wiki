@@ -22,7 +22,7 @@ The Characteristics of the Student are:
 
 - Limited focus: Smartphones and a class full of friends is a recipe for low focus. The students, in general, have a difficulty paying attention for too much time. 
 
-- Smartphone First: The students will search for content, such as video lessons, through their smatphones
+- Smartphone First: The students will search for content, such as video lessons, through their smartphones. Today is rare not build an application with the `Mobile first` thinking
 
 
 </p></details>
