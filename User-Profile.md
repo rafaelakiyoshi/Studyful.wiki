@@ -7,6 +7,7 @@
 > "There are two main ways to obtain a User Profile, depending on available time and other resources: questionnaries distributed to actual users or interviews with people knowleadgeable about the whole population of users. The technique that produces the most accurate and reliable results is to gather data direclty from intend users through a questionnarie."
 [Mayhew usability engineering lifecycle](https://dl.acm.org/citation.cfm?id=299574). 
 
+## Process
 
 <details><summary><strong> 1) Determine users categories:</strong></summary><p>
 
@@ -67,5 +68,6 @@
 
 </p></details>
 
+## User Profile Data Summary
 
 
