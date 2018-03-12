@@ -16,6 +16,14 @@
 </p></details>
 
 <details><summary><strong> 2) Determine relevant users characteristics:</strong></summary><p>
+The Characteristics of the Student are:
+
+- Classroom Oriented: The students grow in classroom. Teachers show them the content right away with various guides thru the years. So the students feel more comfortable with some explain of the question overall.
+
+- Limited focus: Smartphones and a class full of friends is a recipe for low focus. The students, in general, have a difficulty paying attention for too much time. 
+
+- Smartphone First: The students will search for content, such as video lessons, 
+
 
 </p></details>
 
