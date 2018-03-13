@@ -33,7 +33,7 @@ The Characteristics of the Student are:
 </p></details>
 
 
-<details><summary><strong>4) Get a management feedback on the draft:</strong></summary><p>
+<details><summary><strong>4) Validate our questionnaire with users and Professor feedback:</strong></summary><p>
 
 </p></details>
 
