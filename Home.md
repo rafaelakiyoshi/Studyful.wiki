@@ -1,11 +1,11 @@
-Welcome to the _Studyful _wiki!
+Welcome to the _StudyfuL_ wiki!
 
 <p align="center">
   <img width="460" height="300" src="https://i.imgur.com/0IGHCPA.png">
 </p>
 
 
-_Studyful _is a collaborative platform to help Brazilian students in their studies to National Exam the High School (ENEM). This project will be build following the [Mayhew usability engineering lifecycle](https://dl.acm.org/citation.cfm?id=299574). 
+_Studyful_ is a collaborative platform to help Brazilian students in their studies to National Exam the High School (ENEM). This project will be build following the [Mayhew usability engineering lifecycle](https://dl.acm.org/citation.cfm?id=299574). 
 
 # Why _Studyful_?
 The ENEM is the greatest opportunity for the Brazilian student enter in College. In 2017 6,1 million students signed up to do the exam. In Brazil there are many factors that prejudices studies such as public transportation, poor conditions of the public schools and little to none accompaniment of the teachers upon their students given that are more then 40 students in each classroom. 
@@ -42,7 +42,7 @@ Task | Responsible | Deadline
 ------------- | ------------- | -------------
 User Profile | Gustavo Sabino | 12/03/2018
 Tasks Analysis | Rafael Akiyoshi | 17/03/2018
-Platform Features | Gustavo Sabino | 19/03/2018
+Platform Capabilities and Constraints | Gustavo Sabino | 19/03/2018
 Project's General Principles | Rafael Akiyoshi | 22/03/2018
 Usabilitys Goals | Gustavo Sabino | 24/03/2018
 Style Guide | Rafael Akiyoshi | 28/03/2018
