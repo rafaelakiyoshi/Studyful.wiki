@@ -1,6 +1,6 @@
 |Version|Date|Author|Modification|
 |-----|-----|-----|-----|
-|0.1|11/03/2018|Gustavo Sabino|Eliciting the Platform Capabilities and Constraints|
+|0.1|19/03/2018|Gustavo Sabino|Eliciting the Platform Capabilities and Constraints|
 
 
 
@@ -10,3 +10,6 @@ This project involves many Non-Functional Requirements related to the user inter
 
 
 
+|ID|Description|Type|
+|-----|-----|-----|
+|RNF-01|Studyful must run on mobile devices such as Iphone, from version 5s and so on, and Android 5.0 +|------|
