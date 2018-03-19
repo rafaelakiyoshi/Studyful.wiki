@@ -1,4 +1,12 @@
+|Version|Date|Author|Modification|
+|-----|-----|-----|-----|
+|0.1|11/03/2018|Gustavo Sabino|Eliciting the Platform Capabilities and Constraints|
 
-According to (Julie A. Jacko)[Human Computer Interaction Handbook] Platform Capabilities and Constraints define the scope possibilities for the UX design. 
+
+
+According to [Julie A. Jacko](https://books.google.com.br/books?id=dVrRBQAAQBAJ&dq=Platform+Capabilities+and+Constraints&hl=pt-PT&source=gbs_navlinks_s) Platform Capabilities and Constraints define the scope possibilities for the UX design. 
 
 This project involves many Non-Functional Requirements related to the user interface. We will document them throughout development. A few them is represented below: 
+
+
+
