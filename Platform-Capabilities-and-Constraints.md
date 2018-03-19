@@ -12,4 +12,4 @@ This project involves many Non-Functional Requirements related to the user inter
 
 |ID|Description|Type|
 |-----|-----|-----|
-|RNF-01|Studyful must run on mobile devices such as Iphone, from version 5s and so on, and Android 5.0 +|------|
+|RNF-01|Studyful must run on mobile devices such as Iphone, from version 5s and so forth, and Android 5.0 +|------|
