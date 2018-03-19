@@ -14,4 +14,5 @@ This project involves many Non-Functional Requirements related to the user inter
 |-----|-----|-----|
 |RNF-01|Studyful must run on mobile devices such as Iphone, from version 5s and so forth, and Android 5.0 +|Portability|
 |RNF-02|Studyful must run on desktop browsers. Prioritizing Google Chrome and Mozilla FireFox|Portability|
-|RNF-03||------|
+|RNF-03|Studyful must support both touchscreen and mouse usage for smartphones and computers, respectively  |Portability|
+|RNF-04| |---|
