@@ -44,7 +44,7 @@ User Profile | Gustavo Sabino | 12/03/2018
 Tasks Analysis | Rafael Akiyoshi | 17/03/2018
 Platform Capabilities and Constraints | Gustavo Sabino | 19/03/2018
 Project's General Principles | Rafael Akiyoshi | 22/03/2018
-Usabilitys Goals | Gustavo Sabino | 24/03/2018
+Usability Goals | Gustavo Sabino | 24/03/2018
 Style Guide | Rafael Akiyoshi | 28/03/2018
 
 
