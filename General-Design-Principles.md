@@ -5,7 +5,7 @@
 According to [Wilbert O. Galiz](http://ps.fragnel.edu.in/~dipalis/prgdwnl/eguid.pdf), a well designed interface is a must have in today's new software products. There are many benefits from a good design, they range from saving costs to increases in user's productivity. For the Studyful, we are building a Style Guide for design purposes. This guide will be completed over time. 
 
 
-## Collor Pallet
+# Collor Pallet
 
 > Color adds dimension, or realism, to screen usability. Color draws attention because it attracts a person's eye. - Wilbert O. Galiz
 
@@ -26,7 +26,7 @@ There are some elements in our application that must be emphasized. To achieve t
 
 People are already familiarized with the meaning of some colors, like: Red, for stopping actions, Green for agreement, and so on. We want to continue this convention. 
 
-## Text and Messages
+# Text and Messages
 
 > All communications should simply, clearly, and politely provide the information one must have to effectively use a system  - Wilbert O. Galiz
 
@@ -38,4 +38,6 @@ Do not use Jargons or terms that have meaning to a specific group that is none s
 
 Do not be fancy! Use simple, complete and consistent words. Use positive, nonauthoritarian, nonthereatening, nonpunishing sentences. This tips will minimize the ambiguity and confusion along the usage of the software. 
 
-### 
+### Avoid the `Click Bait` 
+
+Avoid the use of words such as `Click here`, `Follow this`, `Do it now`. This words attract the attention of user and must be used only in special cases, when their attention are needed.  
