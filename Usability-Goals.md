@@ -1,3 +1,6 @@
+According to the [Michigan Tech Usability class](http://cs4760.csl.mtu.edu/2017/lectures/usability/), these usability goals propose that designers evaluate how well a design achieves the proposed. This Goals are Pragmatic Goals 
+
+
 ## learnability:
 
 We belive the software systems should be easy to use.Since the high school student already have many subjects to worry about. Because of that, we want the student learn how to use Studyful around 1 hour.
