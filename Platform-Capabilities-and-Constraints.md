@@ -16,3 +16,6 @@ This project involves some Non-Functional Requirements related to the user inter
 |RNF-02|Studyful must run on desktop browsers. Prioritizing Google Chrome and Mozilla FireFox|Portability|
 |RNF-03|Studyful must support both touchscreen and mouse usage for smartphones and computers, respectively  |Portability|
 |RNF-04|Studyful must be extremely light and have low internet consumption |Efficiency|
+|RNF-05|The system must help users prevent errors by showing them messages in critical moments|Usability|
+|RNF-06|The system must have a minimalist design approach |Usability|
+|RNF-07|The system must use icons that resemble the real world |Usability|
