@@ -5,11 +5,12 @@
 |0.1|11/03/2018|Rafael Akiyoshi|Crating User Profile template|
 |0.2|11/03/2018|Gustavo Sabino|Answer Users Characteristics and Questionnaire|
 |0.3|19/03/2018|Gustavo Sabino|Answer Users Characteristics with references|
+|0.4|27/03/2018|Gustavo Sabino and Rafael Akiyoshi|Adding Personas|
 
 > "There are two main ways to obtain a User Profile, depending on available time and other resources: questionnaries distributed to actual users or interviews with people knowleadgeable about the whole population of users. The technique that produces the most accurate and reliable results is to gather data direclty from intend users through a questionnarie."
 [Mayhew usability engineering lifecycle](https://dl.acm.org/citation.cfm?id=299574). 
 
-## Process
+# Process
 
 ### 1) Determine users categories
 
@@ -25,3 +26,15 @@ According to the [Brazilian Schoolar Census](http://download.inep.gov.br/educaca
 - Connected: 96,5% of the High Schools in Brazil have access to internet and according to [this news](http://agenciabrasil.ebc.com.br/pesquisa-e-inovacao/noticia/2016-10/pesquisa-80-da-populacao-brasileira-entre-9-e-17-anos-usam) 80% of the Brazilian population between 9 and 17 years use the internet 
 
 - Smartphone First: The students will search for content, such as video lessons, through their smartphones. Today is rare not build an application with the `Mobile first` thinking. 
+
+# Personas
+
+<p align="center">
+  <img width="460" height="300" src="https://imgur.com/2tGCbbo">
+</p>
+
+<p align="center">
+  <img width="460" height="300" src="https://imgur.com/qlIlLvG">
+</p>
+
+
