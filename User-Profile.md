@@ -29,12 +29,5 @@ According to the [Brazilian Schoolar Census](http://download.inep.gov.br/educaca
 
 # Personas
 
-<p align="center">
-  <img width="460" height="300" src="https://imgur.com/2tGCbbo">
-</p>
-
-<p align="center">
-  <img width="460" height="300" src="https://imgur.com/qlIlLvG">
-</p>
 
 
