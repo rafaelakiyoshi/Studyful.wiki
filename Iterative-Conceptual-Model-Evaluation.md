@@ -71,6 +71,12 @@ https://docs.google.com/forms/d/e/1FAIpQLSdXfHSA7LSAO8oFdIQr1V1vIGCdRVhvrX8-HskV
 
 https://goo.gl/forms/LnXht4Z9pvED5cqg2
 
+
+### Mockup Used
+![mock](https://i.imgur.com/X19BVTo.png)
+
 ### Evaluations
 
 ### Collected Data
+
+### Mockup Version 2
