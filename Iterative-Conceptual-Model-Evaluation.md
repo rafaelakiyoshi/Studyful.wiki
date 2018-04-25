@@ -75,8 +75,7 @@ https://goo.gl/forms/LnXht4Z9pvED5cqg2
 ### Mockup Used
 ![mock](https://i.imgur.com/X19BVTo.png)
 
-### Evaluations
-
 ### Collected Data
+
 
 ### Mockup Version 2
