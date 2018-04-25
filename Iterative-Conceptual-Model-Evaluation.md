@@ -76,6 +76,10 @@ https://goo.gl/forms/LnXht4Z9pvED5cqg2
 ![mock](https://i.imgur.com/X19BVTo.png)
 
 ### Collected Data
-
+![data1](https://i.imgur.com/FK9G1xG.png)
+![data2](https://i.imgur.com/OyFnBpe.png)
+![data3](https://i.imgur.com/8xMBBf0.png)
+![data4](https://i.imgur.com/FZRRkKX.png)
+![data5](https://i.imgur.com/IkCkMrl.png)
 
 ### Mockup Version 2
