@@ -5,19 +5,19 @@
 |Name|Description|
 |---|---|
 |Pedro|   |
-|Maria|   |
-|João|   |
-|Joaquim|   |
-|Thayná|   |
-|Milena|   |
-|Pablo Vittor|   |
+|Maria|Estudante do Segundo ano do Ensino médio. Tem notas um pouco acima da média e decidiu focar mais nos estudos para  passar no curso de Física na Universidade de Brasília.|
+|João|Estudante do Terceiro ano do Ensino médio. Tem notas um pouco abaixo da média, porém tem o sonho de cursar medicina. em uma universidade Federal.|
+|Joaquim|Joaquin já terminou os estudos no ensino médio. Nunca fez o Enem mas gostaria de ser advogado|
+|Thayná|Cursa o terceiro ano no ensino médio, tem medo de não passar no enem. Sabe manusear o smartphone mas não é boa com computadores.|
+|Milena|Cursa o segundo ano do ensino médio de uma escola pública, é uma boa aluna e já fez o enem para treinar.|
+|Pablo Vittor|Estudante do Terceiro ano do Ensino médio. Tem notas um pouco abaixo da média, porém tem o sonho de cursar Artes Cênicas. em uma universidade Federal.|
 
 #### Using Real People
 
 |Name|Description|
 |---|---|
-|Matheus Gabriel|   |
-|Matheus Gabriel|   |
+|Matheus Gabriel|Ensino Médio Finalizado, Concursado nos bombeiros porém gostaria de passar no Enem enquanto não é chamado|
+|Matheus Gabriel|Ensino médio Finalizado, Cursando Engenharia Aeroespacial porém gostaria de fazer o Enem de Novo|
 
 
 ### Template
@@ -59,12 +59,13 @@ https://docs.google.com/forms/d/e/1FAIpQLSdXfHSA7LSAO8oFdIQr1V1vIGCdRVhvrX8-HskV
 
 **Data Collection Sheet - Task 1 (Resolução de questão)**
 
-|Passo|Correto?|Erros e Comentários|
+|Passo|Correto?|Erros|
 |---|---|---|
 |Da tela inicial, realize questões da Matéria português. |   |   |
 |Selecione a alternativa que corresponde a resposta correta.|   |   |
 |confirme a resposta.|   |   |
 |finalize a sessão de estudos.| | |
+|Descreva os gráficos| | |
 |Retorne a tela inicial.| | 
 
 **Posttest Questionnarie**
@@ -76,10 +77,24 @@ https://goo.gl/forms/LnXht4Z9pvED5cqg2
 ![mock](https://i.imgur.com/X19BVTo.png)
 
 ### Collected Data
+
+|Passo|Correto?|Erros|
+|---|---|---|
+|Da tela inicial, realize questões da Matéria português. |   |   Maria,Joaquim,Thayná,Milena,Pablo,Matheus,Francisco|
+|Selecione a alternativa que corresponde a resposta correta.|   |   |
+|confirme a resposta.|   |   Maria,João,|
+|finalize a sessão de estudos.| | |
+|Descreva os gráficos| | Maria,João,Thayná,Milena,Pablo,,Matheus,Francisco|
+|Retorne a tela inicial.| | Maria,João,Joaquim,Thayná,Milena,Pablo,,Matheus,Francisco|
+
 ![data1](https://i.imgur.com/FK9G1xG.png)
 ![data2](https://i.imgur.com/OyFnBpe.png)
 ![data3](https://i.imgur.com/8xMBBf0.png)
 ![data4](https://i.imgur.com/FZRRkKX.png)
 ![data5](https://i.imgur.com/IkCkMrl.png)
 
-### Expected Improvements
+### Improvements
+
+![mock2](https://i.imgur.com/H6OBQrV.png)
+
+![mocjk2](https://i.imgur.com/STaoc5c.png)
