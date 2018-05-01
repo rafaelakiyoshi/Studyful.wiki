@@ -45,3 +45,11 @@ According to the [Brazilian Schoolar Census](http://download.inep.gov.br/educaca
 
 ![Pedro](https://docs.google.com/drawings/d/e/2PACX-1vSNaqMNIBHR4vln3p0DvyRpa16rPs-clY3XT_Stxzp89eGj62XHy6TWqwJi1CC-uat9ZL4VUKCQnipS/pub?w=1144&h=702)
 
+![Pablo](https://i.imgur.com/Z9uYpvv.jpg)
+
+![Milena](https://i.imgur.com/eF3zvaM.jpg)
+
+![Thayná](https://i.imgur.com/5zJq5yd.jpg)
+
+![Joaquim](https://i.imgur.com/nb71EH2.jpg)
+
