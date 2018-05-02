@@ -191,3 +191,9 @@ https://goo.gl/forms/f4iz4xJfm4zQCUCF3
 |finalize a sessão de estudos.| Todos encontraram a sessão de finalização | |
 |Descreva os gráficos| Não houve erros de descrição. | |
 |Retorne a tela inicial.| Todos tiveram clareza para identificar  | |
+
+![](https://i.imgur.com/Fi0A2CK.png)
+![](https://i.imgur.com/4tbDeZG.png)
+![](https://i.imgur.com/wAiPHMq.png)
+![](https://i.imgur.com/w4nDoPr.png)
+![](https://i.imgur.com/HRMVgTN.png)
