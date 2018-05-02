@@ -1,7 +1,5 @@
 # Work Reengineering
 
-(Descrição dessa task)
-
 Next, we describe how students study today. That is, how students study without _Studyful_: 
 
 The student comes home and then decides to study to do their homework, or for the exams. He opens his agenda, dairy or notebook to see what school subjects he must study today. This student is organized, so he knows how far he studied at the last study session. He answers the questions available in the book and concludes by simply counting the number of hits on the questions he got. For any help in the subjects, the students searches for information on other sites, such as: Youtube, Brainly.
@@ -69,6 +67,42 @@ Other identifying components within Studyful are the elements of the Question. T
 * Level of Difficulty of Question
 * Note of the question.
 
+
+## Define and Design Major Navigation Pathways
+
+In order to navigate between the questions the user should firstly:
+
+* Select the content of the questions you want answered, or
+
+* Start the resolution in random mode, you can see any questions available in Studyful.
+
+* When you start your studies, the questions are laid out on the screen one by one. When you answer a question, a new one appears on the screen.
+
+* The user can choose can not answer an issue. By choosing this, it selects the next option.
+
+* Back and forth actions have the effect of returning the immediately preceding issue and skipping a question, respectively.
+
+* To access other primary products. The user must turn to the side menu and then select the product that he wants to access.
+
+* Accessing the View metrics option gives the user access to their performance. These metrics include: seeing your placement relative to other users; how many correct answers have you got; how well the user is in the various subjects of the enemy;
+
+* Question filters allow the user to select a specific set of questions from those available in Studyful. The user selects the metadata required for the search and then performs the search. Return search is a question-type primary product that matches the information entered by the user.
+
+# Conceptual Model Mockups
+
+You can access our interactive mockup v1 by clicking in the link below: 
+https://marvelapp.com/693a978/screen/41556704
+
+
+We decided to make a mockup for the following features: Answer Questions and Question Filter. We made our mockups on a toll called [MarvelApp](https://marvelapp.com/). With this tool, we could create a quick prototype for the previus Conceptual Model. 
+
+The Mockups photos are shown below.
+
+![mock](https://i.imgur.com/X19BVTo.png)
+
+
+# Model Evaluation
+
 ### Participants
 
 #### Using Personas
@@ -88,7 +122,7 @@ Other identifying components within Studyful are the elements of the Question. T
 |Name|Description|
 |---|---|
 |Matheus Gabriel|Ensino Médio Finalizado, Concursado nos bombeiros porém gostaria de passar no Enem enquanto não é chamado|
-|Matheus Gabriel|Ensino médio Finalizado, Cursando Engenharia Aeroespacial porém gostaria de fazer o Enem de Novo|
+|Francisco Allysson|Ensino médio Finalizado, Cursando Engenharia Aeroespacial porém gostaria de fazer o Enem de Novo|
 
 
 ### Template
@@ -143,10 +177,6 @@ https://docs.google.com/forms/d/e/1FAIpQLSdXfHSA7LSAO8oFdIQr1V1vIGCdRVhvrX8-HskV
 
 https://goo.gl/forms/LnXht4Z9pvED5cqg2
 
-
-### Mockup Used
-![mock](https://i.imgur.com/X19BVTo.png)
-
 ### Collected Data
 
 |Passo|Correto?|Erros|
@@ -163,9 +193,3 @@ https://goo.gl/forms/LnXht4Z9pvED5cqg2
 ![data3](https://i.imgur.com/8xMBBf0.png)
 ![data4](https://i.imgur.com/FZRRkKX.png)
 ![data5](https://i.imgur.com/IkCkMrl.png)
-
-### Improvements
-
-![mock2](https://i.imgur.com/H6OBQrV.png)
-
-![mocjk2](https://i.imgur.com/STaoc5c.png)
