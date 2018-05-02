@@ -4,7 +4,7 @@
 
 Next, we describe how students study today. That is, how students study without _Studyful_: 
 
-The student comes home and then decides to study to do their homework, or for the exams. He opens his agenda, dairy or notebook to see what school subjects he must study today. This student is organized, so he knows how far he studied at the last study session. He answers the questions available in the book and concludes by simply counting the number of hits on the questions he got. For any help in the subjects, the students searches for information on other sites, such as: Youtube, Brainly. 
+The student comes home and then decides to study to do their homework, or for the exams. He opens his agenda, dairy or notebook to see what school subjects he must study today. This student is organized, so he knows how far he studied at the last study session. He answers the questions available in the book and concludes by simply counting the number of hits on the questions he got. For any help in the subjects, the students searches for information on other sites, such as: Youtube, Brainly.
 
 
 _Studyful _proposes two ways of study. One of them, we adopt the reality of technology and allow access to content through the student smartphone.
@@ -13,6 +13,61 @@ _Studyful _proposes two ways of study. One of them, we adopt the reality of tech
 
 
 2) Another way to use studyful if to enable the student to have an optimized smartphone experience. For this, the student, on the way home, or inside the bus, or in any other means of transport.
+
+# Conceptual Model Design v1
+
+_Studyful_ is a product, because students and collaborators can create content for the community through _Studyful_ itself. Students will use the _Studyful_ to test their knowledge, generating insight into their effort. However, for these same reasons, _Studyful_ became a process. Because _Studyful_ changes the way of study, it can be characterized as a process. 
+
+## Products and Processes
+
+The primary product of _Studyful_ is:
+* Questions, and their tools are:
+    *  Question Filter by School Subject (For Students)
+    *  Question Filter by Creator Name (For Students)
+    *  Question Filter by Subject-matter (For Students)
+    *  Question Filter by Difficulty (For Students)
+
+## Presentation Rules for Product
+* The questions are represented by tables in the application. These Tables have a name, an author, a difficulty level and a classification. Users can create as many questions as they want, and they can separate them by subject. 
+
+* By clicking on an issue, the question card will open, it will be displayed on the user's screen. 
+* The questions text is placed in the center of the screen. Your alternatives and associated text should all be visible on the same screen. 
+* Whe clicking on an alternative the answer button should be released for the click. Alternatives should be presented as a check box on the left side, below the text of the question. 
+
+Some initial designs, made in paper, are shown bellow:
+
+
+
+## Design Rules for windows
+
+* Only the selected primary product should appear in the center of the screen. Other products that can be accessed should have their icons available in a side menu for later access.
+
+* Secondary information such as system status, application errors, and additional user actions should be presented through dialog boxes.
+
+* Dialog boxes can not be resized and your text may not require user scroll to be read in full.
+
+* The information displayed on the screen is fixed in size and can not be resized by tools within the application.
+
+* For mobile devices, the side menu should be hidden and then displayed only when a specific button is pressed, set in the upper navigation bar.
+
+* For mobile devices, the selected primary product must occupy the entire screen space. Without the side menu, only the top navigation bar.
+
+
+## Identify Major Displays
+
+Modals are informative texts regarding user actions within the system. These warnings do not prevent the use of the application, by preventing the click in other regions until they are closed, and serve only to transmit information.
+
+* Modal of warnings.
+* Modal of correctness.
+* Modal of errors.
+
+Other identifying components within Studyful are the elements of the Question. They serve to identify the metadata of an issue, among them:
+
+* Statement of the question.
+* Response alternatives.
+* Answer buttons.
+* Level of Difficulty of Question
+* Note of the question.
 
 ### Participants
 
