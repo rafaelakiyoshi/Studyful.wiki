@@ -1,3 +1,19 @@
+# Work Reengineering
+
+(Descrição dessa task)
+
+Next, we describe how students study today. That is, how students study without _Studyful_: 
+
+The student comes home and then decides to study to do their homework, or for the exams. He opens his agenda, dairy or notebook to see what school subjects he must study today. This student is organized, so he knows how far he studied at the last study session. He answers the questions available in the book and concludes by simply counting the number of hits on the questions he got. For any help in the subjects, the students searches for information on other sites, such as: Youtube, Brainly. 
+
+
+_Studyful _proposes two ways of study. One of them, we adopt the reality of technology and allow access to content through the student smartphone.
+
+1) The student arrives from school and decides to study. It opens the _Studyful_ to see your tracking metrics. The student decides to solve questions that fit their level of difficulty. The platform suits the student for a better experience and shows metrics of success and achievements to the user without the need for student to do the work of jotting down his own progress. Thereafter, the student is free to begin his studies without further efforts. 
+
+
+2) Another way to use studyful if to enable the student to have an optimized smartphone experience. For this, the student, on the way home, or inside the bus, or in any other means of transport.
+
 ### Participants
 
 #### Using Personas
