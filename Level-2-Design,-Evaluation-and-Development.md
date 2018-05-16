@@ -1,5 +1,52 @@
 # Screen Design Standards
 
+### Flux control
+
+The purpose of this stage of the usability cycle is to ensure consistency and simplicity in detailed designs for all interfaces. Consistency contributes to the ease of learning and the ease of memorizing the application.
+According to Mayhew the interface design standards can be based on an already consolidated platform. In the case of Studyful, we will use the Google’s Material Design. The author classifies the interface standards in the following categories:
+
+* Control Standards
+* Product/process window standards
+* Dialog box contents standards
+* Message box contents standards
+* Input device interactions standards
+* Feedback standards
+
+
+Below, we identify the Interface Patterns for Categories found in Studyful:
+
+### Control Standards
+
+* Use **Radion buttons**  to select  question Answer 
+* Use **Checkboxes** to select of one or more items from a list or Selecting items within a sub-selection
+* Use **Text input**  to search of Topics, Subjects and Authors. Typically used in forms. 
+* Use **Button** to communicate Actions such as: Confirm answer, Close Dialogs, Go back and Forward through the questions. 
+
+### Control Standards
+
+* Use **Navigation Text** to indicates what Topic or subject the user are studying right now. This should appear in the Top of the application. 
+
+* Use **Progress Indicators**  to express the length of the proficiency of the user in their Subject on the main screen or where are the user right now in the application.
+
+* Use **Lists** to show groups of text or images. 
+Lists should be sorted in logical ways, such as: numeric, alphabetical or chronological 
+
+### Dialog box contents standards
+
+* Use **Dialog Boxes** when errors are throw, the user decides to exit the evaluation or when the user finishes their studies. 
+* The **Dialog Box** must have a white background with black text. 
+* The **Dialog Box** must have a Header that indicates the type of action. 
+* The **Dialog Box** must have a button to confirm the continuation of the process.
+* The **Dialog Box** shouldn’t have more than two buttons.
+
+## Message box contents standards
+
+* Use **Snackbars** to indicate the loss of internet connection
+ 
+## Feedback standards
+
+Use **Snackbars** to indicate short text of feedback
+
 # Screen Design Standards Prototyping
 
 ![](https://i.imgur.com/rwzR3sG.png)
