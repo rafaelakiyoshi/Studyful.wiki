@@ -61,3 +61,14 @@ https://goo.gl/forms/f4iz4xJfm4zQCUCF3
 |finalize a sessão de estudos.| Todos encontraram a sessão de finalização | |
 |Descreva os gráficos| Não houve erros de descrição. | |
 |Retorne a tela inicial.| Todos tiveram clareza para identificar  | |
+
+
+![pergunta1](https://i.imgur.com/Ya2X7ta.png)
+![pergunta 2](https://i.imgur.com/h828C8M.png)
+![pergunta 3](https://i.imgur.com/JiBdoKx.png)
+![pergunta 4](https://i.imgur.com/0S3X6KP.png)
+![pergunta 5](https://i.imgur.com/SKGmUQF.png)
+![pergunta 6](https://i.imgur.com/nJGwfIb.png)
+![pergunta 7](https://i.imgur.com/1n2y2ZL.png)
+![pergunta 8](https://i.imgur.com/rebaOLA.png)
+![pergunta 9](https://i.imgur.com/rKOO8Ny.png)
