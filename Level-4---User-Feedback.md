@@ -1,3 +1,9 @@
+# Final Product
+
+![](https://i.imgur.com/ODpyKW5.png)
+
+![](https://i.imgur.com/TY3P4Lj.png)
+
 # Collected Data
 
 This data came from  a questionare apply with users of Studyful app. The data was summarized by computing simple percentage of users giving each response to each question. 
