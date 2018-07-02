@@ -21,10 +21,6 @@ This data came from  a questionare apply with users of Studyful app. The data wa
 ![resultado_Esperado](https://i.imgur.com/FTksqHv.png)
 
 ## Function Satisfaction
-![busca_simples1](https://i.imgur.com/0oiijoN.png)
-![busca_simples2](https://i.imgur.com/NhxusSB.png)
-![busca_avancada1](https://i.imgur.com/7nKi61d.png)
-![busca_avancada2](https://i.imgur.com/QwsYjwt.png)
 ![facilidade_responder_questao](https://i.imgur.com/6XlP7xg.png)
 ![graficos_facil](https://i.imgur.com/TMBZrVL.png)
 ![questoes_materia_tela_inicial](https://i.imgur.com/Y7WLnkW.png)
