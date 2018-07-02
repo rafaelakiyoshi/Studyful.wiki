@@ -3,27 +3,27 @@
 This data came from  a questionare apply with users of Studyful app. The data was summarized by computing simple percentage of users giving each response to each question. 
 
 ## User information
-![idade](https://i.imgur.com/TYxKxh1.png)
-![exp](https://i.imgur.com/UeJoKDP.png)
-![escolaridade](https://i.imgur.com/WPpeAZN.png)
+![idade](https://i.imgur.com/b5eINE9.png)
+![exp](https://i.imgur.com/z1skHOP.png)
+![escolaridade](https://i.imgur.com/7qJlxf6.png)
 
 ## Satisfaction on use of Studyful
 
-![identificar](https://i.imgur.com/thIcEu3.png)
-![campos](https://i.imgur.com/ZlheR4x.png)
-![navegacao](https://i.imgur.com/4XxpeN7.png)
-![msg_erro](blob:https://imgur.com/b1878e80-e5e0-4286-8696-744e6bbe5e80)
-![passo_questao](https://i.imgur.com/FvQQLAe.png)
-![cancelar_op](https://i.imgur.com/Qpsa8LR.png)
+![identificar](https://i.imgur.com/7fxYlkd.png)
+![campos](https://i.imgur.com/2srB1S1.png)
+![navegacao](https://i.imgur.com/3Zb5p94.png)
+![msg_erro](https://i.imgur.com/BJTGJPf.png)
+![passo_questao](https://i.imgur.com/9NcehLa.png)
+![cancelar_op](https://i.imgur.com/mj4pFAg.png)
 
-![facilidade_uso](https://i.imgur.com/ir86UFf.png)
-![auxilia_estudo](https://i.imgur.com/ztPu5R8.png)
-![resultado_Esperado](https://i.imgur.com/FTksqHv.png)
+![facilidade_uso](https://i.imgur.com/fDZgJto.png)
+![auxilia_estudo](https://i.imgur.com/aRuqOFM.png)
+![resultado_Esperado](https://i.imgur.com/dtgTaS6.png)
 
 ## Function Satisfaction
-![facilidade_responder_questao](https://i.imgur.com/6XlP7xg.png)
-![graficos_facil](https://i.imgur.com/TMBZrVL.png)
-![questoes_materia_tela_inicial](https://i.imgur.com/Y7WLnkW.png)
+![facilidade_responder_questao](https://i.imgur.com/ZnF2kL3.png)
+![graficos_facil](https://i.imgur.com/YNF4Z2N.png)
+![questoes_materia_tela_inicial](https://i.imgur.com/VbQtYox.png)
 
 Interpretação os dados do usuários
 
